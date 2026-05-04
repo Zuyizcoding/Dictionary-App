@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IT Dictionary</string>
+    <string name="hint_search">e.g. algorithm, cache…</string>
+    <string name="btn_lookup">LOOKUP</string>
+    <string name="exact_match_label">EXACT MATCH</string>
+    <string name="no_results">No results found</string>
+    <string name="no_results_hint">Try a different keyword</string>
+    <string name="toast_empty_input">Please enter a word to search</string>
+</resources>

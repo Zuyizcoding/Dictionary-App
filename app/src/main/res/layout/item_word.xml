@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_word_card"
+    android:layout_marginBottom="10dp"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvItemWord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/primary"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="6dp"
+        tools:text="bandwidth"/>
+
+    <View
+        android:layout_width="30dp"
+        android:layout_height="2dp"
+        android:background="@color/accent"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvItemDefinition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:lineSpacingMultiplier="1.4"
+        android:maxLines="3"
+        android:ellipsize="end"
+        tools:text="The maximum rate of data transfer across a network path, typically measured in bits per second."/>
+
+</LinearLayout>
